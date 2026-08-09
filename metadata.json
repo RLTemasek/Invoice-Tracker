@@ -1,0 +1,6 @@
+{
+  "name": "InvoicePulse Tracker",
+  "description": "Real-time invoice payment tracking and anti-double payment prevention system synced with live cloud Excel data sources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
